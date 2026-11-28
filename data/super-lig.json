@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:50:46.799Z",
+  "updatedAt": "2026-11-28T17:13:38.427Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -153,19 +153,6 @@
     },
     {
       "rank": 12,
-      "team": "GENÇLERBİRLİĞİ",
-      "played": 12,
-      "won": 4,
-      "drawn": 2,
-      "lost": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 21,
-      "goalDifference": -8,
-      "points": 14,
-      "form": ""
-    },
-    {
-      "rank": 13,
       "team": "ERZURUMSPOR FK",
       "played": 12,
       "won": 4,
@@ -174,6 +161,19 @@
       "goalsFor": 10,
       "goalsAgainst": 18,
       "goalDifference": -8,
+      "points": 14,
+      "form": ""
+    },
+    {
+      "rank": 13,
+      "team": "GENÇLERBİRLİĞİ",
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 14,
+      "goalsAgainst": 24,
+      "goalDifference": -10,
       "points": 14,
       "form": ""
     },
@@ -205,6 +205,19 @@
     },
     {
       "rank": 16,
+      "team": "SAMSUNSPOR A.Ş.",
+      "played": 13,
+      "won": 3,
+      "drawn": 1,
+      "lost": 9,
+      "goalsFor": 15,
+      "goalsAgainst": 29,
+      "goalDifference": -14,
+      "points": 10,
+      "form": ""
+    },
+    {
+      "rank": 17,
       "team": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
       "played": 12,
       "won": 2,
@@ -214,19 +227,6 @@
       "goalsAgainst": 20,
       "goalDifference": -11,
       "points": 8,
-      "form": ""
-    },
-    {
-      "rank": 17,
-      "team": "SAMSUNSPOR A.Ş.",
-      "played": 12,
-      "won": 2,
-      "drawn": 1,
-      "lost": 9,
-      "goalsFor": 12,
-      "goalsAgainst": 28,
-      "goalDifference": -16,
-      "points": 7,
       "form": ""
     },
     {
@@ -244,17 +244,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 317900,
-      "date": "2026-11-28T13:00:00.000Z",
-      "timestamp": 1795870800,
-      "round": "13. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "SAMSUNSPOR A.Ş.",
-      "away": "GENÇLERBİRLİĞİ"
-    },
     {
       "id": 317892,
       "date": "2026-11-28T16:00:00.000Z",
