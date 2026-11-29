@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:43:45.287Z",
+  "updatedAt": "2026-11-29T16:59:59.974Z",
   "sources": [
     {
       "name": "FotMob",
@@ -35,7 +35,7 @@
           "homeScore": 0,
           "awayScore": 0,
           "status": "",
-          "kind": "upcoming",
+          "kind": "live",
           "result": ""
         },
         {
