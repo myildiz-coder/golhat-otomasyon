@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:16:15.397Z",
+  "updatedAt": "2026-11-29T11:46:06.679Z",
   "source": "FotMob",
   "sourceUrl": "https://www.fotmob.com/",
   "providerChain": [
@@ -23,8 +23,8 @@
   ],
   "summary": {
     "total": 25,
-    "live": 0,
-    "upcoming": 25,
+    "live": 2,
+    "upcoming": 23,
     "finished": 0
   },
   "matches": [
@@ -219,12 +219,12 @@
       "venue": "",
       "home": "Udinese",
       "away": "Fiorentina",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "minute": null,
-      "status": "NS",
+      "minute": 15,
+      "status": "LIVE",
       "statusLong": "",
-      "kind": "upcoming"
+      "kind": "live"
     },
     {
       "id": 5749766,
@@ -399,12 +399,12 @@
       "venue": "",
       "home": "ADO Den Haag",
       "away": "FC Utrecht",
-      "homeScore": 0,
-      "awayScore": 0,
-      "minute": null,
-      "status": "NS",
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 28,
+      "status": "LIVE",
       "statusLong": "",
-      "kind": "upcoming"
+      "kind": "live"
     },
     {
       "id": 5781814,
