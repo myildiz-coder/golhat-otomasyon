@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T23:06:59.556Z",
+  "updatedAt": "2026-11-30T04:07:31.558Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "round": "14. Hafta",
-  "roundLabel": "14. Hafta",
+  "round": "13. Hafta",
+  "roundLabel": "13. Hafta",
   "standings": [
     {
       "rank": 1,
@@ -248,7 +248,7 @@
       "id": 317896,
       "date": "2026-11-30T16:00:00.000Z",
       "timestamp": 1796054400,
-      "round": "14. Hafta",
+      "round": "13. Hafta",
       "status": "NS",
       "statusLong": "Başlamadı",
       "venue": "",
@@ -259,7 +259,7 @@
       "id": 317899,
       "date": "2026-11-30T18:00:00.000Z",
       "timestamp": 1796061600,
-      "round": "14. Hafta",
+      "round": "13. Hafta",
       "status": "NS",
       "statusLong": "Başlamadı",
       "venue": "",
