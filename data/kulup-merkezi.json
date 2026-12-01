@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:30:10.986Z",
+  "updatedAt": "2026-12-01T02:41:43.963Z",
   "sources": [
     {
       "name": "FotMob",
@@ -241,23 +241,9 @@
       "stadium": "RAMS Park",
       "squad": {
         "total": 28,
-        "injured": 4
+        "injured": 5
       },
       "nextMatches": [
-        {
-          "id": 5904819,
-          "date": "2026-11-30T18:00:00.000Z",
-          "timestamp": 1796061600,
-          "tournament": "Süper Lig",
-          "stage": "",
-          "home": "Beşiktaş",
-          "away": "Galatasaray",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "",
-          "kind": "upcoming",
-          "result": ""
-        },
         {
           "id": 5904827,
           "date": "2026-12-04T17:00:00.000Z",
@@ -327,9 +313,37 @@
           "status": "",
           "kind": "upcoming",
           "result": ""
+        },
+        {
+          "id": 1000023203,
+          "date": "2027-01-17T00:00:00.000Z",
+          "timestamp": 1800144000,
+          "tournament": "Süper Lig",
+          "stage": "",
+          "home": "Gaziantep FK",
+          "away": "Galatasaray",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "",
+          "kind": "upcoming",
+          "result": ""
         }
       ],
       "recentMatches": [
+        {
+          "id": 5904819,
+          "date": "2026-11-30T18:00:00.000Z",
+          "timestamp": 1796061600,
+          "tournament": "Süper Lig",
+          "stage": "",
+          "home": "Beşiktaş",
+          "away": "Galatasaray",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "FT",
+          "kind": "finished",
+          "result": "D"
+        },
         {
           "id": 6106339,
           "date": "2026-11-24T17:45:00.000Z",
@@ -382,20 +396,6 @@
           "away": "VfB Stuttgart",
           "homeScore": 2,
           "awayScore": 0,
-          "status": "FT",
-          "kind": "finished",
-          "result": "W"
-        },
-        {
-          "id": 5904790,
-          "date": "2026-10-30T17:00:00.000Z",
-          "timestamp": 1793379600,
-          "tournament": "Süper Lig",
-          "stage": "",
-          "home": "Konyaspor",
-          "away": "Galatasaray",
-          "homeScore": 0,
-          "awayScore": 4,
           "status": "FT",
           "kind": "finished",
           "result": "W"
@@ -465,20 +465,6 @@
       },
       "nextMatches": [
         {
-          "id": 5904819,
-          "date": "2026-11-30T18:00:00.000Z",
-          "timestamp": 1796061600,
-          "tournament": "Süper Lig",
-          "stage": "",
-          "home": "Beşiktaş",
-          "away": "Galatasaray",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "",
-          "kind": "upcoming",
-          "result": ""
-        },
-        {
           "id": 5904828,
           "date": "2026-12-06T13:00:00.000Z",
           "timestamp": 1796562000,
@@ -547,9 +533,37 @@
           "status": "",
           "kind": "upcoming",
           "result": ""
+        },
+        {
+          "id": 6112355,
+          "date": "2027-01-21T17:45:00.000Z",
+          "timestamp": 1800553500,
+          "tournament": "Europa League",
+          "stage": "",
+          "home": "Beşiktaş",
+          "away": "Union St.Gilloise",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "",
+          "kind": "upcoming",
+          "result": ""
         }
       ],
       "recentMatches": [
+        {
+          "id": 5904819,
+          "date": "2026-11-30T18:00:00.000Z",
+          "timestamp": 1796061600,
+          "tournament": "Süper Lig",
+          "stage": "",
+          "home": "Beşiktaş",
+          "away": "Galatasaray",
+          "homeScore": 1,
+          "awayScore": 1,
+          "status": "FT",
+          "kind": "finished",
+          "result": "D"
+        },
         {
           "id": 6112357,
           "date": "2026-11-26T17:45:00.000Z",
@@ -605,20 +619,6 @@
           "status": "FT",
           "kind": "finished",
           "result": "L"
-        },
-        {
-          "id": 5904786,
-          "date": "2026-11-01T16:00:00.000Z",
-          "timestamp": 1793548800,
-          "tournament": "Süper Lig",
-          "stage": "",
-          "home": "Kasımpaşa",
-          "away": "Beşiktaş",
-          "homeScore": 2,
-          "awayScore": 2,
-          "status": "FT",
-          "kind": "finished",
-          "result": "D"
         }
       ],
       "officialUrl": "https://bjk.com.tr/tr/haber_listesi/1",
@@ -681,23 +681,9 @@
       "stadium": "Papara Park",
       "squad": {
         "total": 30,
-        "injured": 6
+        "injured": 5
       },
       "nextMatches": [
-        {
-          "id": 5904816,
-          "date": "2026-11-30T16:00:00.000Z",
-          "timestamp": 1796054400,
-          "tournament": "Süper Lig",
-          "stage": "",
-          "home": "Göztepe",
-          "away": "Trabzonspor",
-          "homeScore": 0,
-          "awayScore": 0,
-          "status": "",
-          "kind": "upcoming",
-          "result": ""
-        },
         {
           "id": 5904821,
           "date": "2026-12-06T16:00:00.000Z",
@@ -767,9 +753,37 @@
           "status": "",
           "kind": "upcoming",
           "result": ""
+        },
+        {
+          "id": 6667820,
+          "date": "2027-01-04T17:00:00.000Z",
+          "timestamp": 1799082000,
+          "tournament": "Super Cup",
+          "stage": "",
+          "home": "Trabzonspor",
+          "away": "Fenerbahçe",
+          "homeScore": 0,
+          "awayScore": 0,
+          "status": "",
+          "kind": "upcoming",
+          "result": ""
         }
       ],
       "recentMatches": [
+        {
+          "id": 5904816,
+          "date": "2026-11-30T16:00:00.000Z",
+          "timestamp": 1796054400,
+          "tournament": "Süper Lig",
+          "stage": "",
+          "home": "Göztepe",
+          "away": "Trabzonspor",
+          "homeScore": 0,
+          "awayScore": 1,
+          "status": "FT",
+          "kind": "finished",
+          "result": "W"
+        },
         {
           "id": 6112542,
           "date": "2026-11-26T20:00:00.000Z",
@@ -825,20 +839,6 @@
           "status": "FT",
           "kind": "finished",
           "result": "W"
-        },
-        {
-          "id": 6112501,
-          "date": "2026-11-05T17:45:00.000Z",
-          "timestamp": 1793900700,
-          "tournament": "Conference League",
-          "stage": "",
-          "home": "Trabzonspor",
-          "away": "Freiburg",
-          "homeScore": 0,
-          "awayScore": 1,
-          "status": "FT",
-          "kind": "finished",
-          "result": "L"
         }
       ],
       "officialUrl": "https://www.trabzonspor.org.tr/tr/haberler?team=trabzonspor",
