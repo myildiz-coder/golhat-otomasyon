@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:38:16.025Z",
+  "updatedAt": "2026-12-05T17:32:57.743Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -36,6 +36,19 @@
     },
     {
       "rank": 3,
+      "team": "AMED SPORTİF FAALİYETLER",
+      "played": 14,
+      "won": 8,
+      "drawn": 3,
+      "lost": 3,
+      "goalsFor": 31,
+      "goalsAgainst": 19,
+      "goalDifference": 12,
+      "points": 27,
+      "form": ""
+    },
+    {
+      "rank": 4,
       "team": "BEŞİKTAŞ A.Ş.",
       "played": 13,
       "won": 8,
@@ -44,19 +57,6 @@
       "goalsFor": 28,
       "goalsAgainst": 15,
       "goalDifference": 13,
-      "points": 26,
-      "form": ""
-    },
-    {
-      "rank": 4,
-      "team": "AMED SPORTİF FAALİYETLER",
-      "played": 13,
-      "won": 8,
-      "drawn": 2,
-      "lost": 3,
-      "goalsFor": 30,
-      "goalsAgainst": 18,
-      "goalDifference": 12,
       "points": 26,
       "form": ""
     },
@@ -193,14 +193,14 @@
     {
       "rank": 15,
       "team": "CORENDON ALANYASPOR",
-      "played": 13,
+      "played": 14,
       "won": 3,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 7,
-      "goalsFor": 11,
-      "goalsAgainst": 22,
+      "goalsFor": 12,
+      "goalsAgainst": 23,
       "goalDifference": -11,
-      "points": 12,
+      "points": 13,
       "form": ""
     },
     {
@@ -244,17 +244,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 317904,
-      "date": "2026-12-05T13:00:00.000Z",
-      "timestamp": 1796475600,
-      "round": "14. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "AMED SPORTİF FAALİYETLER",
-      "away": "CORENDON ALANYASPOR"
-    },
     {
       "id": 317903,
       "date": "2026-12-05T16:00:00.000Z",
