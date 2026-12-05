@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:29:03.498Z",
+  "updatedAt": "2026-12-05T00:00:10.745Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -11,14 +11,14 @@
     {
       "rank": 1,
       "team": "GALATASARAY A.Ş.",
-      "played": 13,
-      "won": 10,
+      "played": 14,
+      "won": 11,
       "drawn": 2,
       "lost": 1,
-      "goalsFor": 30,
-      "goalsAgainst": 17,
-      "goalDifference": 13,
-      "points": 32,
+      "goalsFor": 33,
+      "goalsAgainst": 19,
+      "goalDifference": 14,
+      "points": 35,
       "form": ""
     },
     {
@@ -115,13 +115,13 @@
     {
       "rank": 9,
       "team": "ÇAYKUR RİZESPOR A.Ş.",
-      "played": 13,
+      "played": 14,
       "won": 6,
       "drawn": 2,
-      "lost": 5,
-      "goalsFor": 18,
-      "goalsAgainst": 18,
-      "goalDifference": 0,
+      "lost": 6,
+      "goalsFor": 20,
+      "goalsAgainst": 21,
+      "goalDifference": -1,
       "points": 20,
       "form": ""
     },
@@ -244,17 +244,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 317907,
-      "date": "2026-12-04T17:00:00.000Z",
-      "timestamp": 1796403600,
-      "round": "14. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "GALATASARAY A.Ş.",
-      "away": "ÇAYKUR RİZESPOR A.Ş."
-    },
     {
       "id": 317906,
       "date": "2026-12-05T10:30:00.000Z",
