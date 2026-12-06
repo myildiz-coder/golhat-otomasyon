@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:07:24.570Z",
+  "updatedAt": "2026-12-06T14:35:20.325Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -88,6 +88,19 @@
     },
     {
       "rank": 7,
+      "team": "KOCAELİSPOR",
+      "played": 14,
+      "won": 7,
+      "drawn": 3,
+      "lost": 4,
+      "goalsFor": 18,
+      "goalsAgainst": 13,
+      "goalDifference": 5,
+      "points": 24,
+      "form": ""
+    },
+    {
+      "rank": 8,
       "team": "KASIMPAŞA A.Ş.",
       "played": 13,
       "won": 6,
@@ -96,19 +109,6 @@
       "goalsFor": 21,
       "goalsAgainst": 15,
       "goalDifference": 6,
-      "points": 23,
-      "form": ""
-    },
-    {
-      "rank": 8,
-      "team": "KOCAELİSPOR",
-      "played": 13,
-      "won": 7,
-      "drawn": 2,
-      "lost": 4,
-      "goalsFor": 16,
-      "goalsAgainst": 11,
-      "goalDifference": 5,
       "points": 23,
       "form": ""
     },
@@ -153,6 +153,19 @@
     },
     {
       "rank": 12,
+      "team": "ERZURUMSPOR FK",
+      "played": 14,
+      "won": 4,
+      "drawn": 3,
+      "lost": 7,
+      "goalsFor": 12,
+      "goalsAgainst": 23,
+      "goalDifference": -11,
+      "points": 15,
+      "form": ""
+    },
+    {
+      "rank": 13,
       "team": "TÜMOSAN KONYASPOR",
       "played": 14,
       "won": 4,
@@ -165,7 +178,7 @@
       "form": ""
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "GENÇLERBİRLİĞİ",
       "played": 13,
       "won": 4,
@@ -174,19 +187,6 @@
       "goalsFor": 14,
       "goalsAgainst": 24,
       "goalDifference": -10,
-      "points": 14,
-      "form": ""
-    },
-    {
-      "rank": 14,
-      "team": "ERZURUMSPOR FK",
-      "played": 13,
-      "won": 4,
-      "drawn": 2,
-      "lost": 7,
-      "goalsFor": 10,
-      "goalsAgainst": 21,
-      "goalDifference": -11,
       "points": 14,
       "form": ""
     },
@@ -244,17 +244,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 317909,
-      "date": "2026-12-06T10:30:00.000Z",
-      "timestamp": 1796553000,
-      "round": "14. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "ERZURUMSPOR FK",
-      "away": "KOCAELİSPOR"
-    },
     {
       "id": 317905,
       "date": "2026-12-06T13:00:00.000Z",
