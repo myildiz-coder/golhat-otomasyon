@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:27:20.563Z",
+  "updatedAt": "2026-12-14T18:15:20.597Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,8 +23,8 @@
   ],
   "summary": {
     "total": 5,
-    "live": 0,
-    "upcoming": 5,
+    "live": 2,
+    "upcoming": 3,
     "finished": 0
   },
   "matches": [
@@ -39,12 +39,12 @@
       "venue": "Gaziantep Stadium",
       "home": "Gaziantep FK",
       "away": "Beşiktaş",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 54,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1557512,
@@ -93,12 +93,12 @@
       "venue": "New Balance Arena",
       "home": "Atalanta",
       "away": "Genoa",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 45,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1550231,
