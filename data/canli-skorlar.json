@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:02:04.968Z",
+  "updatedAt": "2026-12-15T22:26:41.814Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -7,7 +7,7 @@
     "FotMob"
   ],
   "degraded": false,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "timezone": "Europe/Istanbul",
   "trackedLeagues": [
     203,
