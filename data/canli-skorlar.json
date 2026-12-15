@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:15:20.597Z",
+  "updatedAt": "2026-12-15T06:02:04.968Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -7,7 +7,7 @@
     "FotMob"
   ],
   "degraded": false,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "Europe/Istanbul",
   "trackedLeagues": [
     203,
@@ -22,101 +22,10 @@
     88
   ],
   "summary": {
-    "total": 5,
-    "live": 2,
-    "upcoming": 3,
+    "total": 0,
+    "live": 0,
+    "upcoming": 0,
     "finished": 0
   },
-  "matches": [
-    {
-      "id": 1584498,
-      "leagueId": 203,
-      "league": "Süper Lig",
-      "country": "Turkey",
-      "round": "Regular Season - 15",
-      "date": "2026-12-14T20:00:00+03:00",
-      "timestamp": 1797267600,
-      "venue": "Gaziantep Stadium",
-      "home": "Gaziantep FK",
-      "away": "Beşiktaş",
-      "homeScore": 0,
-      "awayScore": 0,
-      "minute": 54,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
-    },
-    {
-      "id": 1557512,
-      "leagueId": 39,
-      "league": "Premier League",
-      "country": "England",
-      "round": "Regular Season - 15",
-      "date": "2026-12-14T23:00:00+03:00",
-      "timestamp": 1797278400,
-      "venue": "MKM Stadium",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
-    },
-    {
-      "id": 1570487,
-      "leagueId": 140,
-      "league": "La Liga",
-      "country": "Spain",
-      "round": "Regular Season - 16",
-      "date": "2026-12-14T23:00:00+03:00",
-      "timestamp": 1797278400,
-      "venue": "RCDE Stadium",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
-    },
-    {
-      "id": 1550227,
-      "leagueId": 135,
-      "league": "Serie A",
-      "country": "Italy",
-      "round": "Regular Season - 15",
-      "date": "2026-12-14T20:30:00+03:00",
-      "timestamp": 1797269400,
-      "venue": "New Balance Arena",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "homeScore": 1,
-      "awayScore": 0,
-      "minute": 45,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
-    },
-    {
-      "id": 1550231,
-      "leagueId": 135,
-      "league": "Serie A",
-      "country": "Italy",
-      "round": "Regular Season - 15",
-      "date": "2026-12-14T22:45:00+03:00",
-      "timestamp": 1797277500,
-      "venue": "Allianz Stadium",
-      "home": "Juventus",
-      "away": "Monza",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
-    }
-  ]
+  "matches": []
 }
