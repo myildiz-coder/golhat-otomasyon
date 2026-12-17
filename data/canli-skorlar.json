@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:57:30.411Z",
+  "updatedAt": "2026-12-17T09:05:06.143Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -288,7 +288,7 @@
       "round": "League Stage - 6",
       "date": "2026-12-17T23:00:00+03:00",
       "timestamp": 1797537600,
-      "venue": "Stelios Kyriakides Stadium",
+      "venue": "Alphamega Stadium",
       "home": "Pafos",
       "away": "Heart Of Midlothian",
       "homeScore": null,
@@ -306,7 +306,7 @@
       "round": "League Stage - 6",
       "date": "2026-12-17T23:00:00+03:00",
       "timestamp": 1797537600,
-      "venue": "Apostolos Nikolaidis Stadium",
+      "venue": "Athens Olympic Stadium",
       "home": "Panathinaikos",
       "away": "Brighton",
       "homeScore": null,
