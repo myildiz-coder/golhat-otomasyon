@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:45:33.913Z",
+  "updatedAt": "2026-12-19T18:51:29.499Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -11,14 +11,14 @@
     {
       "rank": 1,
       "team": "GALATASARAY A.Ş.",
-      "played": 15,
+      "played": 16,
       "won": 12,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 1,
-      "goalsFor": 37,
-      "goalsAgainst": 19,
+      "goalsFor": 38,
+      "goalsAgainst": 20,
       "goalDifference": 18,
-      "points": 38,
+      "points": 39,
       "form": ""
     },
     {
@@ -102,14 +102,14 @@
     {
       "rank": 8,
       "team": "İSTANBUL BAŞAKŞEHİR FK",
-      "played": 15,
+      "played": 16,
       "won": 7,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 5,
-      "goalsFor": 30,
-      "goalsAgainst": 24,
+      "goalsFor": 31,
+      "goalsAgainst": 25,
       "goalDifference": 6,
-      "points": 24,
+      "points": 25,
       "form": ""
     },
     {
@@ -166,6 +166,19 @@
     },
     {
       "rank": 13,
+      "team": "ERZURUMSPOR FK",
+      "played": 16,
+      "won": 4,
+      "drawn": 4,
+      "lost": 8,
+      "goalsFor": 13,
+      "goalsAgainst": 25,
+      "goalDifference": -12,
+      "points": 16,
+      "form": ""
+    },
+    {
+      "rank": 14,
       "team": "GENÇLERBİRLİĞİ",
       "played": 15,
       "won": 4,
@@ -178,29 +191,16 @@
       "form": ""
     },
     {
-      "rank": 14,
-      "team": "ERZURUMSPOR FK",
-      "played": 15,
-      "won": 4,
-      "drawn": 3,
-      "lost": 8,
-      "goalsFor": 12,
-      "goalsAgainst": 24,
-      "goalDifference": -12,
-      "points": 15,
-      "form": ""
-    },
-    {
       "rank": 15,
       "team": "CORENDON ALANYASPOR",
-      "played": 15,
+      "played": 16,
       "won": 3,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 8,
-      "goalsFor": 13,
-      "goalsAgainst": 25,
+      "goalsFor": 14,
+      "goalsAgainst": 26,
       "goalDifference": -12,
-      "points": 13,
+      "points": 14,
       "form": ""
     },
     {
@@ -244,28 +244,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 317921,
-      "date": "2026-12-19T13:00:00.000Z",
-      "timestamp": 1797685200,
-      "round": "16. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "İSTANBUL BAŞAKŞEHİR FK",
-      "away": "ERZURUMSPOR FK"
-    },
-    {
-      "id": 317925,
-      "date": "2026-12-19T16:00:00.000Z",
-      "timestamp": 1797696000,
-      "round": "16. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "GALATASARAY A.Ş.",
-      "away": "CORENDON ALANYASPOR"
-    },
     {
       "id": 317923,
       "date": "2026-12-20T10:30:00.000Z",
