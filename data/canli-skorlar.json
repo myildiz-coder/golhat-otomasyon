@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:51:06.597Z",
+  "updatedAt": "2026-12-19T18:59:11.178Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,9 +23,9 @@
   ],
   "summary": {
     "total": 23,
-    "live": 7,
-    "upcoming": 14,
-    "finished": 2
+    "live": 4,
+    "upcoming": 3,
+    "finished": 16
   },
   "matches": [
     {
@@ -60,9 +60,9 @@
       "homeScore": 1,
       "awayScore": 1,
       "minute": 90,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1584505,
@@ -75,12 +75,12 @@
       "venue": "Rams Park",
       "home": "Galatasaray",
       "away": "Alanyaspor",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557519,
@@ -111,12 +111,12 @@
       "venue": "Vitality Stadium",
       "home": "Bournemouth",
       "away": "Coventry",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557522,
@@ -129,12 +129,12 @@
       "venue": "Elland Road",
       "home": "Leeds",
       "away": "Fulham",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 3,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557524,
@@ -147,12 +147,12 @@
       "venue": "Etihad Stadium",
       "home": "Manchester City",
       "away": "Hull City",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 2,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557523,
@@ -165,12 +165,12 @@
       "venue": "Anfield",
       "home": "Liverpool",
       "away": "Tottenham",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 72,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1570501,
@@ -183,12 +183,12 @@
       "venue": "Estadio Ramón Sánchez-Pizjuán",
       "home": "Sevilla",
       "away": "Racing Santander",
-      "homeScore": 3,
+      "homeScore": 4,
       "awayScore": 0,
       "minute": 90,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1570502,
@@ -201,12 +201,12 @@
       "venue": "Estadio de Mestalla",
       "home": "Valencia",
       "away": "Espanyol",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1570499,
@@ -219,12 +219,12 @@
       "venue": "Estadio El Sadar",
       "home": "Osasuna",
       "away": "Villarreal",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 3,
+      "minute": 65,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1570495,
@@ -255,12 +255,12 @@
       "venue": "Mapei Stadium – Città del Tricolore",
       "home": "Sassuolo",
       "away": "Parma",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 1,
-      "minute": 45,
-      "status": "HT",
-      "statusLong": "Halftime",
-      "kind": "live"
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1550237,
@@ -273,12 +273,12 @@
       "venue": "San Siro/Giuseppe Meazza",
       "home": "AC Milan",
       "away": "Como",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1550238,
@@ -309,12 +309,12 @@
       "venue": "BayArena",
       "home": "Bayer Leverkusen",
       "away": "Eintracht Frankfurt",
-      "homeScore": 1,
-      "awayScore": 0,
-      "minute": 21,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "homeScore": 4,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1575261,
@@ -327,12 +327,12 @@
       "venue": "WWK Arena",
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
-      "homeScore": 0,
-      "awayScore": 1,
-      "minute": 21,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "homeScore": 3,
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1575264,
@@ -345,12 +345,12 @@
       "venue": "Ursapharm-Arena an der Kaiserlinde",
       "home": "SV Elversberg",
       "away": "Hamburger SV",
-      "homeScore": 0,
-      "awayScore": 0,
-      "minute": 20,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1575265,
@@ -364,11 +364,11 @@
       "home": "FSV Mainz 05",
       "away": "1. FC Köln",
       "homeScore": 2,
-      "awayScore": 0,
-      "minute": 21,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1575258,
@@ -381,12 +381,12 @@
       "venue": "Leipzig Red Bull Arena",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 68,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1552262,
@@ -399,12 +399,12 @@
       "venue": "Van Donge & De Roo Stadion",
       "home": "Excelsior",
       "away": "AZ Alkmaar",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 3,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1552267,
@@ -417,12 +417,12 @@
       "venue": "Fortuna Sittard Stadion",
       "home": "Fortuna Sittard",
       "away": "Sparta Rotterdam",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 56,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1552269,
