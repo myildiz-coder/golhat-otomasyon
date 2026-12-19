@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:30:01.629Z",
+  "updatedAt": "2026-12-19T14:45:33.913Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -140,6 +140,19 @@
     },
     {
       "rank": 11,
+      "team": "TÜMOSAN KONYASPOR",
+      "played": 16,
+      "won": 5,
+      "drawn": 2,
+      "lost": 9,
+      "goalsFor": 14,
+      "goalsAgainst": 22,
+      "goalDifference": -8,
+      "points": 17,
+      "form": ""
+    },
+    {
+      "rank": 12,
       "team": "ARCA ÇORUM FK",
       "played": 15,
       "won": 5,
@@ -152,7 +165,7 @@
       "form": ""
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "GENÇLERBİRLİĞİ",
       "played": 15,
       "won": 4,
@@ -165,7 +178,7 @@
       "form": ""
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "ERZURUMSPOR FK",
       "played": 15,
       "won": 4,
@@ -175,19 +188,6 @@
       "goalsAgainst": 24,
       "goalDifference": -12,
       "points": 15,
-      "form": ""
-    },
-    {
-      "rank": 14,
-      "team": "TÜMOSAN KONYASPOR",
-      "played": 15,
-      "won": 4,
-      "drawn": 2,
-      "lost": 9,
-      "goalsFor": 13,
-      "goalsAgainst": 22,
-      "goalDifference": -9,
-      "points": 14,
       "form": ""
     },
     {
@@ -232,29 +232,18 @@
     {
       "rank": 18,
       "team": "EYÜPSPOR",
-      "played": 15,
+      "played": 16,
       "won": 1,
       "drawn": 1,
-      "lost": 13,
+      "lost": 14,
       "goalsFor": 4,
-      "goalsAgainst": 40,
-      "goalDifference": -36,
+      "goalsAgainst": 41,
+      "goalDifference": -37,
       "points": 4,
       "form": ""
     }
   ],
   "fixtures": [
-    {
-      "id": 317924,
-      "date": "2026-12-19T10:30:00.000Z",
-      "timestamp": 1797676200,
-      "round": "16. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "TÜMOSAN KONYASPOR",
-      "away": "EYÜPSPOR"
-    },
     {
       "id": 317921,
       "date": "2026-12-19T13:00:00.000Z",
