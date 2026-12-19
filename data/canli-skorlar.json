@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:48:24.547Z",
+  "updatedAt": "2026-12-19T14:51:06.597Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,9 +23,9 @@
   ],
   "summary": {
     "total": 23,
-    "live": 0,
-    "upcoming": 23,
-    "finished": 0
+    "live": 7,
+    "upcoming": 14,
+    "finished": 2
   },
   "matches": [
     {
@@ -39,12 +39,12 @@
       "venue": "Konya Büyükşehir Belediye Stadyumu",
       "home": "Konyaspor",
       "away": "Eyüpspor",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1584503,
@@ -57,12 +57,12 @@
       "venue": "Başakşehir Fatih Terim Stadyumu",
       "home": "Başakşehir",
       "away": "Erzurumspor FK",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1584505,
@@ -93,12 +93,12 @@
       "venue": "Gtech Community Stadium",
       "home": "Brentford",
       "away": "Newcastle",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 4,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557518,
@@ -183,12 +183,12 @@
       "venue": "Estadio Ramón Sánchez-Pizjuán",
       "home": "Sevilla",
       "away": "Racing Santander",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 3,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1570502,
@@ -255,12 +255,12 @@
       "venue": "Mapei Stadium – Città del Tricolore",
       "home": "Sassuolo",
       "away": "Parma",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 1,
+      "minute": 45,
+      "status": "HT",
+      "statusLong": "Halftime",
+      "kind": "live"
     },
     {
       "id": 1550237,
@@ -309,12 +309,12 @@
       "venue": "BayArena",
       "home": "Bayer Leverkusen",
       "away": "Eintracht Frankfurt",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 21,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1575261,
@@ -327,12 +327,12 @@
       "venue": "WWK Arena",
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 1,
+      "minute": 21,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1575264,
@@ -345,12 +345,12 @@
       "venue": "Ursapharm-Arena an der Kaiserlinde",
       "home": "SV Elversberg",
       "away": "Hamburger SV",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 20,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1575265,
@@ -363,12 +363,12 @@
       "venue": "MEWA Arena",
       "home": "FSV Mainz 05",
       "away": "1. FC Köln",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 2,
+      "awayScore": 0,
+      "minute": 21,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1575258,
