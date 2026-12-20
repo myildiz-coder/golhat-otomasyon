@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:37:34.456Z",
+  "updatedAt": "2026-12-20T14:55:18.855Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
@@ -140,6 +140,19 @@
     },
     {
       "rank": 11,
+      "team": "GENÇLERBİRLİĞİ",
+      "played": 16,
+      "won": 5,
+      "drawn": 3,
+      "lost": 8,
+      "goalsFor": 17,
+      "goalsAgainst": 27,
+      "goalDifference": -10,
+      "points": 18,
+      "form": ""
+    },
+    {
+      "rank": 12,
       "team": "TÜMOSAN KONYASPOR",
       "played": 16,
       "won": 5,
@@ -152,20 +165,20 @@
       "form": ""
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "ARCA ÇORUM FK",
-      "played": 15,
+      "played": 16,
       "won": 5,
       "drawn": 1,
-      "lost": 9,
-      "goalsFor": 23,
-      "goalsAgainst": 33,
-      "goalDifference": -10,
+      "lost": 10,
+      "goalsFor": 24,
+      "goalsAgainst": 35,
+      "goalDifference": -11,
       "points": 16,
       "form": ""
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "ERZURUMSPOR FK",
       "played": 16,
       "won": 4,
@@ -175,19 +188,6 @@
       "goalsAgainst": 25,
       "goalDifference": -12,
       "points": 16,
-      "form": ""
-    },
-    {
-      "rank": 14,
-      "team": "GENÇLERBİRLİĞİ",
-      "played": 15,
-      "won": 4,
-      "drawn": 3,
-      "lost": 8,
-      "goalsFor": 15,
-      "goalsAgainst": 26,
-      "goalDifference": -11,
-      "points": 15,
       "form": ""
     },
     {
@@ -244,17 +244,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 317923,
-      "date": "2026-12-20T10:30:00.000Z",
-      "timestamp": 1797762600,
-      "round": "16. Hafta",
-      "status": "NS",
-      "statusLong": "Başlamadı",
-      "venue": "",
-      "home": "GENÇLERBİRLİĞİ",
-      "away": "ARCA ÇORUM FK"
-    },
     {
       "id": 317927,
       "date": "2026-12-20T13:00:00.000Z",
