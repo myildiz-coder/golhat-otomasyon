@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:00:54.478Z",
+  "updatedAt": "2026-12-20T19:15:54.777Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,9 +23,9 @@
   ],
   "summary": {
     "total": 25,
-    "live": 8,
-    "upcoming": 12,
-    "finished": 5
+    "live": 4,
+    "upcoming": 2,
+    "finished": 19
   },
   "matches": [
     {
@@ -75,12 +75,12 @@
       "venue": "Tüpraş Stadium",
       "home": "Beşiktaş",
       "away": "Rizespor",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 3,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557520,
@@ -93,12 +93,12 @@
       "venue": "American Express Stadium",
       "home": "Brighton",
       "away": "Ipswich",
-      "homeScore": 1,
+      "homeScore": 4,
       "awayScore": 0,
-      "minute": 45,
-      "status": "HT",
-      "statusLong": "Halftime",
-      "kind": "live"
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557525,
@@ -111,12 +111,12 @@
       "venue": "City Ground",
       "home": "Nottingham Forest",
       "away": "Everton",
-      "homeScore": 1,
-      "awayScore": 0,
-      "minute": 45,
-      "status": "HT",
-      "statusLong": "Halftime",
-      "kind": "live"
+      "homeScore": 2,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557526,
@@ -129,12 +129,12 @@
       "venue": "Stadium of Light",
       "home": "Sunderland",
       "away": "Crystal Palace",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 2,
-      "minute": 45,
-      "status": "HT",
-      "statusLong": "Halftime",
-      "kind": "live"
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557517,
@@ -147,12 +147,12 @@
       "venue": "Emirates Stadium",
       "home": "Arsenal",
       "away": "Manchester United",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 3,
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1570500,
@@ -183,12 +183,12 @@
       "venue": "Municipal de Balaídos",
       "home": "Celta Vigo",
       "away": "Atletico Madrid",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1570493,
@@ -201,12 +201,12 @@
       "venue": "Estadio de Mendizorroza",
       "home": "Alaves",
       "away": "Elche",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 2,
+      "awayScore": 0,
+      "minute": 88,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1570498,
@@ -219,12 +219,12 @@
       "venue": "Coliseum Alfonso Pérez",
       "home": "Getafe",
       "away": "Levante",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 85,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1570497,
@@ -275,10 +275,10 @@
       "away": "Cagliari",
       "homeScore": 1,
       "awayScore": 0,
-      "minute": 45,
-      "status": "HT",
-      "statusLong": "Halftime",
-      "kind": "live"
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1550246,
@@ -292,11 +292,11 @@
       "home": "Venezia",
       "away": "Monza",
       "homeScore": 1,
-      "awayScore": 1,
-      "minute": 45,
-      "status": "HT",
-      "statusLong": "Halftime",
-      "kind": "live"
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1550242,
@@ -309,12 +309,12 @@
       "venue": "Luigi Ferraris",
       "home": "Genoa",
       "away": "Udinese",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1550239,
@@ -345,12 +345,12 @@
       "venue": "Europa-Park-Stadion",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
-      "homeScore": 1,
-      "awayScore": 0,
-      "minute": 31,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "homeScore": 2,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1575262,
@@ -363,12 +363,12 @@
       "venue": "An der Alten Försterei",
       "home": "Union Berlin",
       "away": "1899 Hoffenheim",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 5,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1575263,
@@ -381,12 +381,12 @@
       "venue": "VELTINS-Arena",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 45,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1552265,
@@ -418,11 +418,11 @@
       "home": "Cambuur",
       "away": "Groningen",
       "homeScore": 1,
-      "awayScore": 1,
-      "minute": 70,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1552263,
@@ -436,11 +436,11 @@
       "home": "Feyenoord",
       "away": "Twente",
       "homeScore": 1,
-      "awayScore": 2,
-      "minute": 70,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
+      "awayScore": 4,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1552264,
@@ -453,12 +453,12 @@
       "venue": "De Adelaarshorst",
       "home": "GO Ahead Eagles",
       "away": "Ajax",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1552266,
@@ -471,12 +471,12 @@
       "venue": "Philips Stadion",
       "home": "PSV Eindhoven",
       "away": "PEC Zwolle",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 13,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     }
   ]
 }
