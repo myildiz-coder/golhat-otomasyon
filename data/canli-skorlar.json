@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:56:00.202Z",
+  "updatedAt": "2026-12-21T18:34:32.234Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,8 +23,8 @@
   ],
   "summary": {
     "total": 3,
-    "live": 0,
-    "upcoming": 3,
+    "live": 1,
+    "upcoming": 2,
     "finished": 0
   },
   "matches": [
@@ -39,12 +39,12 @@
       "venue": "Papara Park",
       "home": "Trabzonspor",
       "away": "Kocaelispor",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 77,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1557521,
