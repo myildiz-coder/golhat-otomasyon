@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:34:32.234Z",
+  "updatedAt": "2026-12-22T00:58:50.528Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -7,7 +7,7 @@
     "FotMob"
   ],
   "degraded": false,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "timezone": "Europe/Istanbul",
   "trackedLeagues": [
     203,
@@ -22,65 +22,10 @@
     88
   ],
   "summary": {
-    "total": 3,
-    "live": 1,
-    "upcoming": 2,
+    "total": 0,
+    "live": 0,
+    "upcoming": 0,
     "finished": 0
   },
-  "matches": [
-    {
-      "id": 1584510,
-      "leagueId": 203,
-      "league": "Süper Lig",
-      "country": "Turkey",
-      "round": "Regular Season - 16",
-      "date": "2026-12-21T20:00:00+03:00",
-      "timestamp": 1797872400,
-      "venue": "Papara Park",
-      "home": "Trabzonspor",
-      "away": "Kocaelispor",
-      "homeScore": 0,
-      "awayScore": 0,
-      "minute": 77,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
-    },
-    {
-      "id": 1557521,
-      "leagueId": 39,
-      "league": "Premier League",
-      "country": "England",
-      "round": "Regular Season - 16",
-      "date": "2026-12-21T23:00:00+03:00",
-      "timestamp": 1797883200,
-      "venue": "Stamford Bridge",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
-    },
-    {
-      "id": 1570494,
-      "leagueId": 140,
-      "league": "La Liga",
-      "country": "Spain",
-      "round": "Regular Season - 17",
-      "date": "2026-12-21T23:00:00+03:00",
-      "timestamp": 1797883200,
-      "venue": "San Mamés Stadium",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
-    }
-  ]
+  "matches": []
 }
