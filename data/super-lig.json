@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T18:17:13.040Z",
+  "updatedAt": "2026-12-22T00:39:59.400Z",
   "source": "Türkiye Futbol Federasyonu (TFF)",
   "sourceUrl": "https://www.tff.org/default.aspx?pageID=198",
   "leagueId": "TFF-SUPER-LIG",
   "season": 2026,
   "seasonLabel": "2026/27",
-  "round": "16. Hafta",
-  "roundLabel": "16. Hafta",
+  "round": "17. Hafta",
+  "roundLabel": "17. Hafta",
   "standings": [
     {
       "rank": 1,
@@ -37,13 +37,13 @@
     {
       "rank": 3,
       "team": "TRABZONSPOR A.Ş.",
-      "played": 15,
+      "played": 16,
       "won": 11,
       "drawn": 1,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": 32,
-      "goalsAgainst": 11,
-      "goalDifference": 21,
+      "goalsAgainst": 12,
+      "goalDifference": 20,
       "points": 34,
       "form": ""
     },
@@ -62,6 +62,19 @@
     },
     {
       "rank": 5,
+      "team": "KOCAELİSPOR",
+      "played": 16,
+      "won": 9,
+      "drawn": 3,
+      "lost": 4,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "goalDifference": 7,
+      "points": 30,
+      "form": ""
+    },
+    {
+      "rank": 6,
       "team": "FENERBAHÇE A.Ş.",
       "played": 16,
       "won": 8,
@@ -74,7 +87,7 @@
       "form": ""
     },
     {
-      "rank": 6,
+      "rank": 7,
       "team": "KASIMPAŞA A.Ş.",
       "played": 16,
       "won": 7,
@@ -84,19 +97,6 @@
       "goalsAgainst": 16,
       "goalDifference": 7,
       "points": 28,
-      "form": ""
-    },
-    {
-      "rank": 7,
-      "team": "KOCAELİSPOR",
-      "played": 15,
-      "won": 8,
-      "drawn": 3,
-      "lost": 4,
-      "goalsFor": 20,
-      "goalsAgainst": 14,
-      "goalDifference": 6,
-      "points": 27,
       "form": ""
     },
     {
@@ -245,15 +245,103 @@
   ],
   "fixtures": [
     {
-      "id": 317919,
-      "date": "2026-12-21T17:00:00.000Z",
-      "timestamp": 1797872400,
-      "round": "16. Hafta",
+      "id": 317928,
+      "date": "2027-01-15T17:00:00.000Z",
+      "timestamp": 1800032400,
+      "round": "17. Hafta",
       "status": "NS",
       "statusLong": "Başlamadı",
       "venue": "",
-      "home": "TRABZONSPOR A.Ş.",
-      "away": "KOCAELİSPOR"
+      "home": "GAZİANTEP FUTBOL KULÜBÜ A.Ş.",
+      "away": "GALATASARAY A.Ş."
+    },
+    {
+      "id": 317931,
+      "date": "2027-01-16T10:30:00.000Z",
+      "timestamp": 1800095400,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "ÇAYKUR RİZESPOR A.Ş.",
+      "away": "GENÇLERBİRLİĞİ"
+    },
+    {
+      "id": 317933,
+      "date": "2027-01-16T13:00:00.000Z",
+      "timestamp": 1800104400,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "ARCA ÇORUM FK",
+      "away": "TÜMOSAN KONYASPOR"
+    },
+    {
+      "id": 317934,
+      "date": "2027-01-16T16:00:00.000Z",
+      "timestamp": 1800115200,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "FENERBAHÇE A.Ş.",
+      "away": "AMED SPORTİF FAALİYETLER"
+    },
+    {
+      "id": 317935,
+      "date": "2027-01-17T10:30:00.000Z",
+      "timestamp": 1800181800,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "KOCAELİSPOR",
+      "away": "KASIMPAŞA A.Ş."
+    },
+    {
+      "id": 317930,
+      "date": "2027-01-17T13:00:00.000Z",
+      "timestamp": 1800190800,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "CORENDON ALANYASPOR",
+      "away": "İSTANBUL BAŞAKŞEHİR FK"
+    },
+    {
+      "id": 317936,
+      "date": "2027-01-17T13:00:00.000Z",
+      "timestamp": 1800190800,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "ERZURUMSPOR FK",
+      "away": "TRABZONSPOR A.Ş."
+    },
+    {
+      "id": 317932,
+      "date": "2027-01-17T16:00:00.000Z",
+      "timestamp": 1800201600,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "GÖZTEPE A.Ş.",
+      "away": "BEŞİKTAŞ A.Ş."
+    },
+    {
+      "id": 317929,
+      "date": "2027-01-18T17:00:00.000Z",
+      "timestamp": 1800291600,
+      "round": "17. Hafta",
+      "status": "NS",
+      "statusLong": "Başlamadı",
+      "venue": "",
+      "home": "EYÜPSPOR",
+      "away": "SAMSUNSPOR A.Ş."
     }
   ]
 }
