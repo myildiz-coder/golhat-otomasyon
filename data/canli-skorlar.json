@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:29:41.096Z",
+  "updatedAt": "2026-12-26T19:38:11.650Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,9 +23,9 @@
   ],
   "summary": {
     "total": 7,
-    "live": 4,
-    "upcoming": 2,
-    "finished": 1
+    "live": 0,
+    "upcoming": 1,
+    "finished": 6
   },
   "matches": [
     {
@@ -58,11 +58,11 @@
       "home": "Everton",
       "away": "Sunderland",
       "homeScore": 0,
-      "awayScore": 0,
-      "minute": 30,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "awayScore": 2,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557531,
@@ -76,11 +76,11 @@
       "home": "Fulham",
       "away": "Brighton",
       "homeScore": 0,
-      "awayScore": 1,
-      "minute": 29,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "awayScore": 4,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557533,
@@ -95,10 +95,10 @@
       "away": "Brentford",
       "homeScore": 0,
       "awayScore": 0,
-      "minute": 29,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557536,
@@ -113,10 +113,10 @@
       "away": "Bournemouth",
       "homeScore": 1,
       "awayScore": 0,
-      "minute": 29,
-      "status": "1H",
-      "statusLong": "First Half",
-      "kind": "live"
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557532,
@@ -129,12 +129,12 @@
       "venue": "MKM Stadium",
       "home": "Hull City",
       "away": "Liverpool",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557535,
