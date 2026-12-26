@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:16:28.152Z",
+  "updatedAt": "2026-12-26T15:29:41.096Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,9 +23,9 @@
   ],
   "summary": {
     "total": 7,
-    "live": 0,
-    "upcoming": 7,
-    "finished": 0
+    "live": 4,
+    "upcoming": 2,
+    "finished": 1
   },
   "matches": [
     {
@@ -39,12 +39,12 @@
       "venue": "Villa Park",
       "home": "Aston Villa",
       "away": "Leeds",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 2,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557530,
@@ -57,12 +57,12 @@
       "venue": "Hill Dickinson Stadium",
       "home": "Everton",
       "away": "Sunderland",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 30,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1557531,
@@ -75,12 +75,12 @@
       "venue": "Craven Cottage",
       "home": "Fulham",
       "away": "Brighton",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 1,
+      "minute": 29,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1557533,
@@ -93,12 +93,12 @@
       "venue": "Portman Road Stadium",
       "home": "Ipswich",
       "away": "Brentford",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 29,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1557536,
@@ -111,12 +111,12 @@
       "venue": "Tottenham Hotspur Stadium",
       "home": "Tottenham",
       "away": "Bournemouth",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 0,
+      "minute": 29,
+      "status": "1H",
+      "statusLong": "First Half",
+      "kind": "live"
     },
     {
       "id": 1557532,
