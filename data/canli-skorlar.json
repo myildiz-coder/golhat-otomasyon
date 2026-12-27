@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:12:37.763Z",
+  "updatedAt": "2026-12-27T23:59:00.807Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -7,7 +7,7 @@
     "FotMob"
   ],
   "degraded": false,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "timezone": "Europe/Istanbul",
   "trackedLeagues": [
     203,
@@ -22,65 +22,10 @@
     88
   ],
   "summary": {
-    "total": 3,
-    "live": 1,
+    "total": 0,
+    "live": 0,
     "upcoming": 0,
-    "finished": 2
+    "finished": 0
   },
-  "matches": [
-    {
-      "id": 1557528,
-      "leagueId": 39,
-      "league": "Premier League",
-      "country": "England",
-      "round": "Regular Season - 17",
-      "date": "2026-12-27T17:00:00+03:00",
-      "timestamp": 1798380000,
-      "venue": "Coventry Building Society Arena",
-      "home": "Coventry",
-      "away": "Chelsea",
-      "homeScore": 1,
-      "awayScore": 3,
-      "minute": 90,
-      "status": "FT",
-      "statusLong": "Match Finished",
-      "kind": "finished"
-    },
-    {
-      "id": 1557534,
-      "leagueId": 39,
-      "league": "Premier League",
-      "country": "England",
-      "round": "Regular Season - 17",
-      "date": "2026-12-27T19:30:00+03:00",
-      "timestamp": 1798389000,
-      "venue": "Old Trafford",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "homeScore": 2,
-      "awayScore": 0,
-      "minute": 90,
-      "status": "FT",
-      "statusLong": "Match Finished",
-      "kind": "finished"
-    },
-    {
-      "id": 1557529,
-      "leagueId": 39,
-      "league": "Premier League",
-      "country": "England",
-      "round": "Regular Season - 17",
-      "date": "2026-12-27T22:00:00+03:00",
-      "timestamp": 1798398000,
-      "venue": "Selhurst Park",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "homeScore": 0,
-      "awayScore": 0,
-      "minute": 55,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
-    }
-  ]
+  "matches": []
 }
