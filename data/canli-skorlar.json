@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:41:11.534Z",
+  "updatedAt": "2026-12-27T15:50:26.329Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -23,8 +23,8 @@
   ],
   "summary": {
     "total": 3,
-    "live": 0,
-    "upcoming": 3,
+    "live": 1,
+    "upcoming": 2,
     "finished": 0
   },
   "matches": [
@@ -39,12 +39,12 @@
       "venue": "Coventry Building Society Arena",
       "home": "Coventry",
       "away": "Chelsea",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 1,
+      "awayScore": 3,
+      "minute": 90,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     },
     {
       "id": 1557534,
