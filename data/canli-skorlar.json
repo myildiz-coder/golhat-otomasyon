@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:50:26.329Z",
+  "updatedAt": "2026-12-27T20:12:37.763Z",
   "source": "API-Football",
   "sourceUrl": "https://www.api-football.com/",
   "providerChain": [
@@ -24,8 +24,8 @@
   "summary": {
     "total": 3,
     "live": 1,
-    "upcoming": 2,
-    "finished": 0
+    "upcoming": 0,
+    "finished": 2
   },
   "matches": [
     {
@@ -42,9 +42,9 @@
       "homeScore": 1,
       "awayScore": 3,
       "minute": 90,
-      "status": "2H",
-      "statusLong": "Second Half",
-      "kind": "live"
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557534,
@@ -57,12 +57,12 @@
       "venue": "Old Trafford",
       "home": "Manchester United",
       "away": "Nottingham Forest",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 2,
+      "awayScore": 0,
+      "minute": 90,
+      "status": "FT",
+      "statusLong": "Match Finished",
+      "kind": "finished"
     },
     {
       "id": 1557529,
@@ -75,12 +75,12 @@
       "venue": "Selhurst Park",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "homeScore": null,
-      "awayScore": null,
-      "minute": null,
-      "status": "NS",
-      "statusLong": "Not Started",
-      "kind": "upcoming"
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 55,
+      "status": "2H",
+      "statusLong": "Second Half",
+      "kind": "live"
     }
   ]
 }
